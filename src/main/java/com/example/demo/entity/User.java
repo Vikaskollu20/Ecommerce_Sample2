@@ -4,7 +4,7 @@ public class User {
 
     private Long id;
     private String name;
-    private String email;
+    private String emailAddress;
     private String mobileNumber;
 
     public Long getId() {
@@ -23,12 +23,12 @@ public class User {
         this.name = name;
     }
 
-    public String getEmail() {
-        return email;
+    public String getEmailAddress() {
+        return emailAddress;
     }
 
-    public void setEmail(String email) {
-        this.email = email;
+    public void setEmailAddress(String emailAddress) {
+        this.emailAddress = emailAddress;
     }
 
     public String getMobileNumber() {
@@ -44,8 +44,8 @@ public class User {
         return "User{" +
                 "id=" + id +
                 ", name='" + name + '\'' +
-                ", email='" + email + '\'' +
-                ", mobileNumber='" + mobileNumber + '\'' +
+                ", email='" + emailAddress + '\'' +
+                ", mobileNo='" + mobileNumber + '\'' +
                 '}';
     }
 }
